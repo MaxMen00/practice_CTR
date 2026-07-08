@@ -1,0 +1,6 @@
+employee_id,employee_name,department_code,position,hourly_rate
+EMP-0001,Иванов Иван,PRIMARY,Специалист,950
+EMP-0002,Петрова Анна,DOCS,Старший специалист,1150
+EMP-0003,Сидоров Пётр,APPROVAL,Ведущий специалист,
+EMP-0004,Козлова Мария,LEGAL,Юрист,1600
+EMP-0005,Новиков Алексей,FINANCE,Аналитик,1450

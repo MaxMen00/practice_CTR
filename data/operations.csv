@@ -1,0 +1,6 @@
+case_id,operation_id,operation_name,operation_category,employee_id,department_code,timestamp_start,timestamp_end,duration_minutes,status
+CASE-00001,OP-000001,Регистрация заявки,Регистрация,EMP-0001,PRIMARY,2025-01-10 09:00:00,2025-01-10 09:25:00,25,completed
+CASE-00001,OP-000002,Проверка документов,Проверка,EMP-0002,DOCS,2025-01-10 09:30:00,2025-01-10 10:15:00,45,completed
+CASE-00002,OP-000003,Согласование,Согласование,EMP-0003,APPROVAL,2025-01-11 11:00:00,2025-01-11 11:40:00,40,completed
+CASE-00002,OP-000004,Юридическая проверка,Проверка,EMP-0004,LEGAL,2025-01-11 12:00:00,2025-01-11 13:00:00,60,completed
+CASE-00003,OP-000005,Финансовая проверка,Проверка,EMP-0005,FINANCE,2025-01-12 14:00:00,2025-01-12 14:50:00,50,completed

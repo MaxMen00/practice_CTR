@@ -1,0 +1,6 @@
+department_code,department_name,default_hourly_rate
+PRIMARY,Первичная обработка,900
+DOCS,Проверка документов,1100
+APPROVAL,Согласование,1200
+LEGAL,Юридический отдел,1500
+FINANCE,Финансовый отдел,1400
